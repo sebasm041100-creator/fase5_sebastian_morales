@@ -1,0 +1,27 @@
+#Sebastian Camilo Morales Pineda
+#Grupo:649
+#Programa: Ingenieria electronica 
+#Codigo fuenta: Autoria Propia
+empleados=["edaurdo","camilo","martha","liliana"]
+horas_diarias_trabajadas=[
+    [9,8,5,7,5],
+    [5,10,9,7,9],
+    [9,7,6,8,6],
+    [10,11,10,11,10]
+    ]
+
+print("Horas diarias trabajadas por cada empleado:")
+
+def calcular_horas(horas):
+    total_horas = sum(horas)
+    return total_horas
+
+for i, empleado in enumerate(empleados):
+    total_horas = calcular_horas(horas_diarias_trabajadas[i])
+    if total_horas > 40:
+        print(f"{empleado} : {total_horas} horas - SOBRETIEMPO.")  
+    else:
+        print(f"{empleado} : {total_horas} horas - HORARIO ESTANDAR.") 
+        
+        
+        
